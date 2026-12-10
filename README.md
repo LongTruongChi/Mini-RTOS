@@ -30,6 +30,7 @@ MiniRTOS/
 ├── Inc/            # Kernel headers
 ├── Port/           # ARM Cortex-M3 port
 ├── Test/           # Host-based unit tests
+|── Document/       # Documentation
 └── README.md
 ```
 
@@ -40,12 +41,6 @@ MiniRTOS/
 - Context switching verification using QEMU/GDB.
 - Context save/restore validation.
 - Runtime behavior verification.
-
-## Project Information
-
-- **Start Date:** October 31, 2026
-- **Completion Date:** December 2, 2026
-- **Status:** Completed
 
 ## Objective
 
